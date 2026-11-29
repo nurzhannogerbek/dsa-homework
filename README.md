@@ -11,3 +11,4 @@
 | 05 | Pandas: Series, DataFrame и фильтры       | [hw05](hw05/) |
 | 06 | Pandas: очистка данных                    | [hw06](hw06/) |
 | 07 | Pandas: groupby, pivot, merge             | [hw07](hw07/) |
+| 08 | Визуализация: Matplotlib, Seaborn, Plotly | [hw08](hw08/) |
