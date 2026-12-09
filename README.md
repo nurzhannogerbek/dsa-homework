@@ -13,3 +13,4 @@
 | 07 | Pandas: groupby, pivot, merge             | [hw07](hw07/) |
 | 08 | Визуализация: Matplotlib, Seaborn, Plotly | [hw08](hw08/) |
 | EDA | Проект модуля 1: расход автомобилей 1970–1982 | [eda-project](eda-project/) |
+| 09 | Описательная статистика, распределения, вероятность | [hw09](hw09/) |
